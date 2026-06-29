@@ -1,0 +1,26 @@
+name: wsi_mil
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - pytorch-cuda=11.8      # Change to 12.1/12.4 if your server CUDA stack requires it.
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - tensorboard
+  - h5py
+  - pillow
+  - opencv
+  - shapely
+  - openslide
+  - openslide-python
+  - pip
+  - pip:
+      # Keep pip section minimal; add project-specific pip-only packages here if needed.
+      - tqdm
