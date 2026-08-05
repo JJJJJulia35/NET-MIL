@@ -11,3 +11,7 @@ DEMO_009,G1,0,0,CgA-,trainval,training,training,validation
 DEMO_010,G1,0,1,CgA+,trainval,training,training,validation
 DEMO_011,G2,1,0,CgA-,trainval,training,training,validation
 DEMO_012,G2,1,1,CgA+,trainval,training,training,validation
+DEMO_013,G1,0,0,CgA-,test,test,test,test
+DEMO_014,G1,0,1,CgA+,test,test,test,test
+DEMO_015,G2,1,0,CgA-,test,test,test,test
+DEMO_016,G2,1,1,CgA+,test,test,test,test
