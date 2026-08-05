@@ -1,0 +1,5 @@
+slide_id,label,path
+DEMO_001,0,/path/to/DEMO_001.svs
+DEMO_002,0,/path/to/DEMO_002.svs
+DEMO_003,1,/path/to/DEMO_003.svs
+DEMO_004,1,/path/to/DEMO_004.svs
