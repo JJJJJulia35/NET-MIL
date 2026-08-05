@@ -18,12 +18,20 @@ The repository contains code for:
 
 ```text
 .
-├── extract_features_alltiles.py   # WSI tissue segmentation, tiling, QC, and feature extraction
+├── data/
+│   ├── README.md
+│   ├── demo/
+│   │   ├── README.md
+│   │   └── manifest_train_demo.csv
+│   └── manifests/
+│       └── manifest_features_template.csv
+├── extract_features_alltiles.py   # WSI segmentation, tiling, QC, and feature extraction
 ├── model.py                       # Attention MIL and dual-branch multi-task MIL models
 ├── train.py                       # Dual-branch multi-task MIL training
-├── eval_multitask_best.py         # Cross-validation and fixed-threshold test evaluation
+├── eval_multitask_best.py         # Cross-validation and fixed-threshold evaluation
 ├── environment.yml                # Conda environment specification
 ├── requirements.txt               # Python dependency list
+├── .gitignore                     # Excludes private data and large generated files
 └── README.md
 ```
 
