@@ -1,0 +1,13 @@
+slide_id,class,label,label_cga,class_cga,split,fold-0,fold-1,fold-2
+DEMO_001,G1,0,0,CgA-,trainval,validation,training,training
+DEMO_002,G1,0,1,CgA+,trainval,validation,training,training
+DEMO_003,G2,1,0,CgA-,trainval,validation,training,training
+DEMO_004,G2,1,1,CgA+,trainval,validation,training,training
+DEMO_005,G1,0,0,CgA-,trainval,training,validation,training
+DEMO_006,G1,0,1,CgA+,trainval,training,validation,training
+DEMO_007,G2,1,0,CgA-,trainval,training,validation,training
+DEMO_008,G2,1,1,CgA+,trainval,training,validation,training
+DEMO_009,G1,0,0,CgA-,trainval,training,training,validation
+DEMO_010,G1,0,1,CgA+,trainval,training,training,validation
+DEMO_011,G2,1,0,CgA-,trainval,training,training,validation
+DEMO_012,G2,1,1,CgA+,trainval,training,training,validation
