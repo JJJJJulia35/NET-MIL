@@ -46,6 +46,14 @@ conda activate wsi_mil
 
 The main dependencies include PyTorch, torchvision, OpenSlide, OpenCV, h5py, NumPy, pandas, scikit-learn, matplotlib, TensorBoard, Pillow, and Shapely.
 
+## Data Availability
+
+A de-identified public subset of 39 H&E-stained whole-slide images and
+accompanying slide-level labels has been deposited as an unpublished Zenodo
+draft.
+
+Link: https://zenodo.org/records/21815070?preview=1&token=eyJhbGciOiJIUzUxMiIsImlhdCI6MTc4NTk3OTg0NywiZXhwIjoxNzkzNzUwMzk5fQ.eyJpZCI6IjcwMzEwZmU2LTNhYTktNDEzNy1hYzJjLWVjODI4ODY2NzQxOSIsImRhdGEiOnt9LCJyYW5kb20iOiJmODA5MTEyOTY3MGNlYTc1YTgyNTkxM2RkNGU2MTIwMSJ9.i0Vz6XUr4JM0U4Df9zIKPX7LNowPHr1IG2Mv6Uxud-VLda6SmJGePSd2GLdo0xsYuVgGIavElBB8hWUycwhtRw
+
 ## Input Manifest
 
 ### Feature Extraction Manifest
